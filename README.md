@@ -14,6 +14,7 @@ saves a table as a spreadsheet. No extension to install and no account.
 | [Floating video](tools/video-pip/code.js) | Keeps the video in a small window on top while you do something else. |
 | [Repeat a part](tools/video-loop/code.js) | Marks a start and an end and repeats that part. Good for music, dance and languages. |
 | [Save video image](tools/video-frame/code.js) | Saves the current frame as a PNG at full quality, without player buttons. |
+| [Dark page](tools/dark-page/code.js) | Turns a bright page dark and keeps photos and videos in their normal colours. |
 <!-- /tools -->
 
 ## Install
@@ -52,6 +53,7 @@ Ferramentas pequenas e gratuitas que ficam na barra de favoritos do navegador, s
 | [Vídeo flutuante](tools/video-pip/code.js) | Deixa o vídeo numa janelinha por cima enquanto você faz outra coisa. |
 | [Repetir trecho](tools/video-loop/code.js) | Marca início e fim e repete o trecho. Bom para música, dança e idiomas. |
 | [Salvar imagem do vídeo](tools/video-frame/code.js) | Salva a cena atual em PNG na qualidade original, sem os botões do player. |
+| [Página escura](tools/dark-page/code.js) | Escurece uma página clara e mantém fotos e vídeos nas cores normais. |
 <!-- /tools -->
 
 ## Licence
