@@ -1,0 +1,14 @@
+{
+  "order": 8,
+  "group": "data",
+  "name": {
+    "en": "Clean link",
+    "pt": "Link limpo",
+    "es": "Enlace limpio"
+  },
+  "description": {
+    "en": "Copies the page address without the tracking codes added by ads and social networks.",
+    "pt": "Copia o endereço da página sem os códigos de rastreio de anúncios e redes sociais.",
+    "es": "Copia la dirección de la página sin los códigos de rastreo de anuncios y redes sociales."
+  }
+}
