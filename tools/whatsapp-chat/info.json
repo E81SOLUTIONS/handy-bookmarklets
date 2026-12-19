@@ -1,0 +1,14 @@
+{
+  "order": 9,
+  "group": "data",
+  "name": {
+    "en": "WhatsApp without saving",
+    "pt": "WhatsApp sem salvar",
+    "es": "WhatsApp sin guardar"
+  },
+  "description": {
+    "en": "Opens a WhatsApp chat with any number, without adding it to your contacts.",
+    "pt": "Abre uma conversa no WhatsApp com qualquer número, sem salvar nos contatos.",
+    "es": "Abre un chat de WhatsApp con cualquier número, sin guardarlo en tus contactos."
+  }
+}

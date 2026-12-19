@@ -18,6 +18,7 @@ saves a table as a spreadsheet. No extension to install and no account.
 | [Read aloud](tools/read-aloud/code.js) | Reads the selected text, or the whole article, with your browser's voice. |
 | [Count words](tools/word-count/code.js) | Shows words, characters and reading time for the selected text or the page. |
 | [Clean link](tools/clean-link/code.js) | Copies the page address without the tracking codes added by ads and social networks. |
+| [WhatsApp without saving](tools/whatsapp-chat/code.js) | Opens a WhatsApp chat with any number, without adding it to your contacts. |
 <!-- /tools -->
 
 ## Install
@@ -60,6 +61,7 @@ Ferramentas pequenas e gratuitas que ficam na barra de favoritos do navegador, s
 | [Ler em voz alta](tools/read-aloud/code.js) | Lê o texto selecionado, ou o artigo inteiro, com a voz do navegador. |
 | [Contar palavras](tools/word-count/code.js) | Mostra palavras, caracteres e tempo de leitura do texto selecionado ou da página. |
 | [Link limpo](tools/clean-link/code.js) | Copia o endereço da página sem os códigos de rastreio de anúncios e redes sociais. |
+| [WhatsApp sem salvar](tools/whatsapp-chat/code.js) | Abre uma conversa no WhatsApp com qualquer número, sem salvar nos contatos. |
 <!-- /tools -->
 
 ## Licence
