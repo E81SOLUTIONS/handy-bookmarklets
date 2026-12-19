@@ -1,0 +1,14 @@
+{
+  "order": 6,
+  "group": "page",
+  "name": {
+    "en": "Read aloud",
+    "pt": "Ler em voz alta",
+    "es": "Leer en voz alta"
+  },
+  "description": {
+    "en": "Reads the selected text, or the whole article, with your browser's voice.",
+    "pt": "Lê o texto selecionado, ou o artigo inteiro, com a voz do navegador.",
+    "es": "Lee el texto seleccionado, o el artículo completo, con la voz del navegador."
+  }
+}
