@@ -1,0 +1,14 @@
+{
+  "order": 3,
+  "group": "video",
+  "name": {
+    "en": "Repeat a part",
+    "pt": "Repetir trecho",
+    "es": "Repetir tramo"
+  },
+  "description": {
+    "en": "Marks a start and an end and repeats that part. Good for music, dance and languages.",
+    "pt": "Marca início e fim e repete o trecho. Bom para música, dança e idiomas.",
+    "es": "Marca inicio y fin y repite ese tramo. Útil para música, baile e idiomas."
+  }
+}

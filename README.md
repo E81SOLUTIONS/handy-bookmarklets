@@ -12,6 +12,7 @@ saves a table as a spreadsheet. No extension to install and no account.
 |---|---|
 | [Video speed](tools/video-speed/code.js) | Plays any video from 0.5x to 4x, on YouTube and most other sites, and keeps the speed for the next one. |
 | [Floating video](tools/video-pip/code.js) | Keeps the video in a small window on top while you do something else. |
+| [Repeat a part](tools/video-loop/code.js) | Marks a start and an end and repeats that part. Good for music, dance and languages. |
 <!-- /tools -->
 
 ## Install
@@ -48,6 +49,7 @@ Ferramentas pequenas e gratuitas que ficam na barra de favoritos do navegador, s
 |---|---|
 | [Velocidade do vídeo](tools/video-speed/code.js) | Toca qualquer vídeo de 0,5x a 4x, no YouTube e na maioria dos sites, e mantém a velocidade no próximo. |
 | [Vídeo flutuante](tools/video-pip/code.js) | Deixa o vídeo numa janelinha por cima enquanto você faz outra coisa. |
+| [Repetir trecho](tools/video-loop/code.js) | Marca início e fim e repete o trecho. Bom para música, dança e idiomas. |
 <!-- /tools -->
 
 ## Licence
