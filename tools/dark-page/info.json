@@ -1,0 +1,14 @@
+{
+  "order": 5,
+  "group": "page",
+  "name": {
+    "en": "Dark page",
+    "pt": "Página escura",
+    "es": "Página oscura"
+  },
+  "description": {
+    "en": "Turns a bright page dark and keeps photos and videos in their normal colours.",
+    "pt": "Escurece uma página clara e mantém fotos e vídeos nas cores normais.",
+    "es": "Oscurece una página clara y mantiene fotos y videos con sus colores normales."
+  }
+}
