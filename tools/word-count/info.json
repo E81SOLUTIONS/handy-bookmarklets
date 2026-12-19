@@ -1,0 +1,14 @@
+{
+  "order": 7,
+  "group": "page",
+  "name": {
+    "en": "Count words",
+    "pt": "Contar palavras",
+    "es": "Contar palabras"
+  },
+  "description": {
+    "en": "Shows words, characters and reading time for the selected text or the page.",
+    "pt": "Mostra palavras, caracteres e tempo de leitura do texto selecionado ou da página.",
+    "es": "Muestra palabras, caracteres y tiempo de lectura del texto seleccionado o de la página."
+  }
+}
