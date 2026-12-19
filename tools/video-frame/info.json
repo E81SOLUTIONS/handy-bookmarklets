@@ -1,0 +1,14 @@
+{
+  "order": 4,
+  "group": "video",
+  "name": {
+    "en": "Save video image",
+    "pt": "Salvar imagem do vídeo",
+    "es": "Guardar imagen del video"
+  },
+  "description": {
+    "en": "Saves the current frame as a PNG at full quality, without player buttons.",
+    "pt": "Salva a cena atual em PNG na qualidade original, sem os botões do player.",
+    "es": "Guarda la escena actual en PNG con la calidad original, sin los botones del reproductor."
+  }
+}
