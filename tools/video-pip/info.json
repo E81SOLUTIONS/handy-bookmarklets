@@ -1,0 +1,14 @@
+{
+  "order": 2,
+  "group": "video",
+  "name": {
+    "en": "Floating video",
+    "pt": "Vídeo flutuante",
+    "es": "Video flotante"
+  },
+  "description": {
+    "en": "Keeps the video in a small window on top while you do something else.",
+    "pt": "Deixa o vídeo numa janelinha por cima enquanto você faz outra coisa.",
+    "es": "Deja el video en una ventana pequeña por encima mientras haces otra cosa."
+  }
+}
