@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Handy bookmarklets: free tools for your bookmarks bar</title>
+<meta name="description" content="Free one-click tools for your bookmarks bar: video speed, floating video, dark page, read aloud, clean links and more. No extension, no account.">
+<meta property="og:title" content="Handy bookmarklets">
+<meta property="og:description" content="Free one-click tools for your bookmarks bar: video speed, dark page, clean links and more.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#07101f">
+<link rel="icon" href="logo.png">
+<style>
+  :root { color-scheme: light dark; --bg: #f5f8fc; --card: #fff; --line: #d5deeb; --ink: #0b1526; --soft: #4a5a70; --blue: #0a5bd8; --on-blue: #fff; --green: #0c7a3d; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #07101f; --card: #0e1b31; --line: #21344f; --ink: #f2f6fc; --soft: #a9b8cc; --blue: #2f8cff; --on-blue: #04101f; --green: #35d07a; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  .wrap { max-width: 1040px; margin: auto; padding: 0 20px; }
+  a { color: var(--blue); }
+  :focus-visible { outline: 3px solid var(--green); outline-offset: 3px; }
+  header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 18px; }
+  .brand { display: flex; align-items: center; gap: 10px; color: inherit; font-weight: 600; text-decoration: none; }
+  .brand img { width: 36px; height: 36px; border-radius: 8px; }
+  select { min-height: 44px; padding: 0 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--card); color: inherit; font: inherit; }
+  .hero { padding-block: 40px 28px; }
+  h1 { max-width: 17ch; margin: 0 0 14px; font-size: clamp(2.1rem, 6vw, 3.6rem); line-height: 1.06; letter-spacing: -.03em; text-wrap: balance; }
+  .lead { max-width: 56ch; margin: 0; color: var(--soft); font-size: 1.12rem; }
+  ol { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin: 30px 0 0; padding: 0; list-style: none; counter-reset: n; }
+  ol li { padding: 14px 0 0; border-top: 3px solid var(--green); counter-increment: n; }
+  ol b::before { content: counter(n) ". "; }
+  ol span { display: block; color: var(--soft); }
+  kbd { padding: 1px 6px; border: 1px solid var(--line); border-radius: 6px; background: var(--card); font: .86em ui-monospace, Consolas, monospace; white-space: nowrap; }
+  h2 { margin: 44px 0 14px; font-size: 1.45rem; letter-spacing: -.01em; }
+  ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 14px; margin: 0; padding: 0; list-style: none; }
+  .tool { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; padding: 18px; border: 1px solid var(--line); border-radius: 16px; background: var(--card); }
+  .tool p { flex: 1; margin: 0; color: var(--soft); font-size: .98rem; }
+  .grab { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 16px; border-radius: 12px; background: var(--blue); color: var(--on-blue); font-weight: 650; text-decoration: none; cursor: grab; }
+  .grab:active { cursor: grabbing; }
+  .copy { min-height: 44px; padding: 0; border: 0; background: none; color: var(--blue); font: inherit; font-size: .95rem; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+  .notes { margin: 48px 0 0; padding: 22px; border: 1px solid var(--line); border-radius: 16px; }
+  .notes h2 { margin-top: 0; }
+  .notes p { max-width: 70ch; margin: 0 0 10px; color: var(--soft); }
+  footer { margin-top: 40px; padding-block: 24px 40px; color: var(--soft); }
+  #msg { position: fixed; left: 50%; bottom: 24px; max-width: calc(100vw - 32px); padding: 12px 18px; border-radius: 12px; background: var(--ink); color: var(--bg); transform: translateX(-50%); }
+  #msg:empty { display: none; }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="https://e81.uk"><img src="logo.png" alt="" width="36" height="36">E81 Solutions</a>
+  <select id="lang" aria-label="Language"><option value="en">English</option><option value="pt">Português</option><option value="es">Español</option></select>
+</div></header>
+<main class="wrap">
+  <section class="hero">
+    <h1 data-i18n="title">Small tools for your bookmarks bar</h1>
+    <p class="lead" data-i18n="lead">Speed up a video, darken a page or save a table with one click. Free, with no extension to install and no account.</p>
+    <ol>
+      <li><b data-i18n="s1">Show the bookmarks bar</b><span><kbd>Ctrl+Shift+B</kbd> <kbd>Cmd+Shift+B</kbd> (Mac)</span></li>
+      <li><b data-i18n="s2">Drag a blue button to it</b><span data-i18n="s2b">Hold the button and drop it on the bar.</span></li>
+      <li><b data-i18n="s3">Click it on any site</b><span data-i18n="s3b">Open the video or page first, then click.</span></li>
+    </ol>
+  </section>
+  <h2 data-i18n="video">For videos</h2>
+  <ul>
+      <li class="tool">
+        <a class="grab" href="javascript:void(()=%3E%7B%0Aconst%20lang%20=%20(navigator.language%20%7C%7C%20'en').slice(0,%202);%0Aconst%20t%20=%20(en,%20pt,%20es)%20=%3E%20(lang%20===%20'pt'%20?%20pt%20:%20lang%20===%20'es'%20?%20es%20:%20en);%0Aconst%20BOX%20=%20'handy-bookmarklet-box';%0Aconst%20closeBox%20=%20()%20=%3E%20document.getElementById(BOX)?.remove();%0Aconst%20box%20=%20(fill,%20ms)%20=%3E%20%7B%0AcloseBox();%0Aconst%20host%20=%20document.createElement('div');%0Ahost.id%20=%20BOX;%0Ahost.style.cssText%20=%20'all:initial;position:fixed;top:16px;right:16px;z-index:2147483647';%0Aconst%20card%20=%20document.createElement('div');%0Acard.setAttribute('role',%20'status');%0Acard.style.cssText%20=%20'max-width:320px;padding:12px%2014px;border-radius:12px;background:%230b1526;color:%23fff;font:14px/1.45%20system-ui,sans-serif;box-shadow:0%206px%2024px%20rgba(0,0,0,.4);white-space:pre-line';%0Ahost.attachShadow(%7B%20mode:%20'open'%20%7D).append(card);%0Afill(card);%0Aconst%20full%20=%20document.fullscreenElement;%0A(full%20&amp;&amp;%20full.tagName%20!==%20'VIDEO'%20?%20full%20:%20document.documentElement).append(host);%0Aif%20(ms)%20setTimeout(()%20=%3E%20host.remove(),%20ms);%0A%7D;%0Aconst%20say%20=%20(text,%20ms%20=%204000)%20=%3E%20box((card)%20=%3E%20%7B%20card.textContent%20=%20text;%20%7D,%20ms);%0Aconst%20button%20=%20(label,%20run)%20=%3E%20%7B%0Aconst%20b%20=%20document.createElement('button');%0Ab.type%20=%20'button';%0Ab.textContent%20=%20label;%0Ab.style.cssText%20=%20'min-width:44px;min-height:36px;margin:3px;padding:0%2010px;border:0;border-radius:8px;background:%231d3557;color:%23fff;font:600%2014px%20system-ui,sans-serif;cursor:pointer';%0Ab.addEventListener('click',%20run);%0Areturn%20b;%0A%7D;%0Aconst%20videos%20=%20(root%20=%20document)%20=%3E%20%7B%0Aconst%20found%20=%20%5B...root.querySelectorAll('video')%5D;%0Afor%20(const%20el%20of%20root.querySelectorAll('*'))%20if%20(el.shadowRoot)%20found.push(...videos(el.shadowRoot));%0Afor%20(const%20frame%20of%20root.querySelectorAll('iframe'))%20%7B%0Atry%20%7B%20if%20(frame.contentDocument)%20found.push(...videos(frame.contentDocument));%20%7D%20catch%20%7B%20/*%20other%20site%20*/%20%7D%0A%7D%0Areturn%20found;%0A%7D;%0Aconst%20area%20=%20(v)%20=%3E%20v.clientWidth%20*%20v.clientHeight;%0Aconst%20mainVideo%20=%20()%20=%3E%20videos().sort((a,%20b)%20=%3E%20(!b.paused%20-%20!a.paused)%20%7C%7C%20area(b)%20-%20area(a))%5B0%5D;%0Aconst%20noVideo%20=%20()%20=%3E%20say(t('No%20video%20found%20on%20this%20page.',%20'Nenhum%20v%C3%ADdeo%20encontrado%20nesta%20p%C3%A1gina.',%20'No%20hay%20ning%C3%BAn%20video%20en%20esta%20p%C3%A1gina.'));%0Aconst%20KEY%20=%20'__handySpeed';%0Aif%20(document.getElementById(BOX)%20&amp;&amp;%20window%5BKEY%5D)%20%7B%20closeBox();%20return;%20%7D%0Aif%20(!videos().length)%20%7B%20noVideo();%20return;%20%7D%0Aconst%20apply%20=%20(rate)%20=%3E%20%7B%0Awindow%5BKEY%5D%20=%20rate;%0Afor%20(const%20v%20of%20videos())%20v.playbackRate%20=%20rate;%0A%7D;%0Aif%20(!window%5BKEY%5D)%20%7B%0Adocument.addEventListener('playing',%20(e)%20=%3E%20%7B%20if%20(e.target.tagName%20===%20'VIDEO')%20e.target.playbackRate%20=%20window%5BKEY%5D;%20%7D,%20true);%0A%7D%0Aconst%20now%20=%20window%5BKEY%5D%20%7C%7C%20mainVideo().playbackRate;%0Awindow%5BKEY%5D%20=%20now;%0Abox((card)%20=%3E%20%7B%0Aconst%20title%20=%20document.createElement('div');%0Aconst%20show%20=%20(rate)%20=%3E%20%7B%20title.textContent%20=%20t('Video%20speed',%20'Velocidade%20do%20v%C3%ADdeo',%20'Velocidad%20del%20video')%20+%20':%20'%20+%20rate%20+%20'x';%20%7D;%0Atitle.style.cssText%20=%20'margin:0%203px%206px;font-weight:600';%0Ashow(now);%0Acard.append(title);%0Afor%20(const%20rate%20of%20%5B0.5,%200.75,%201,%201.25,%201.5,%201.75,%202,%202.5,%203,%204%5D)%20%7B%0Acard.append(button(rate%20+%20'x',%20()%20=%3E%20%7B%20apply(rate);%20show(rate);%20%7D));%0A%7D%0Acard.append(button(t('Close',%20'Fechar',%20'Cerrar'),%20closeBox));%0A%7D);%0A%7D)()" data-id="video-speed" data-text="name">Video speed</a>
+        <p data-id="video-speed" data-text="description">Plays any video from 0.5x to 4x, on YouTube and most other sites, and keeps the speed for the next one.</p>
+        <button type="button" class="copy" data-copy="video-speed" data-i18n="copy">Copy code</button>
+      </li>
+  </ul>
+  <h2 data-i18n="page">For reading</h2>
+  <ul>
+
+  </ul>
+  <h2 data-i18n="data">For links and data</h2>
+  <ul>
+
+  </ul>
+  <section class="notes">
+    <h2 data-i18n="know">Good to know</h2>
+    <p data-i18n="k1">The tools run only when you click them, on the page you are viewing. They send nothing to us. Read aloud uses your browser's voices, and some browsers process certain voices online.</p>
+    <p data-i18n="k2">Some sites block bookmarklets or protect their videos. In those cases the tool may not work.</p>
+    <p data-i18n="k3">On a phone, copy the code, save any page as a bookmark, then edit the bookmark and paste the code as its address.</p>
+  </section>
+</main>
+<footer><div class="wrap"><a href="https://github.com/E81SOLUTIONS/handy-bookmarklets" data-i18n="source">Source code on GitHub</a> · <a href="https://e81.uk">e81.uk</a></div></footer>
+<div id="msg" role="status"></div>
+<script>
+const TOOLS = {"video-speed":{"name":{"en":"Video speed","pt":"Velocidade do vídeo","es":"Velocidad del video"},"description":{"en":"Plays any video from 0.5x to 4x, on YouTube and most other sites, and keeps the speed for the next one.","pt":"Toca qualquer vídeo de 0,5x a 4x, no YouTube e na maioria dos sites, e mantém a velocidade no próximo.","es":"Reproduce cualquier video de 0,5x a 4x, en YouTube y la mayoría de los sitios, y mantiene la velocidad en el siguiente."}}};
+const UI = {
+  pt: { title: 'Ferramentas para a sua barra de favoritos', lead: 'Acelere um vídeo, escureça uma página ou salve uma tabela com um clique. Grátis, sem instalar extensão e sem criar conta.', s1: 'Mostre a barra de favoritos', s2: 'Arraste um botão azul até ela', s2b: 'Segure o botão e solte em cima da barra.', s3: 'Clique nele em qualquer site', s3b: 'Abra primeiro o vídeo ou a página, depois clique.', video: 'Para vídeos', page: 'Para leitura', data: 'Para links e dados', copy: 'Copiar código', know: 'Bom saber', k1: 'As ferramentas só funcionam quando você clica, na página que está vendo. Nada é enviado para nós. Ler em voz alta usa as vozes do navegador, e alguns navegadores processam certas vozes pela internet.', k2: 'Alguns sites bloqueiam favoritos desse tipo ou protegem os vídeos. Nesses casos a ferramenta pode não funcionar.', k3: 'No celular, copie o código, salve uma página qualquer nos favoritos, depois edite o favorito e cole o código como endereço.', source: 'Código-fonte no GitHub', drag: 'Arraste este botão para a barra de favoritos.', copied: 'Código copiado. Cole como endereço de um favorito.', doc: 'Ferramentas grátis para a barra de favoritos' },
+  es: { title: 'Herramientas para tu barra de favoritos', lead: 'Acelera un video, oscurece una página o guarda una tabla con un clic. Gratis, sin instalar extensiones y sin crear cuenta.', s1: 'Muestra la barra de favoritos', s2: 'Arrastra un botón azul hasta ella', s2b: 'Mantén pulsado el botón y suéltalo en la barra.', s3: 'Haz clic en él en cualquier sitio', s3b: 'Abre primero el video o la página y luego haz clic.', video: 'Para videos', page: 'Para leer', data: 'Para enlaces y datos', copy: 'Copiar código', know: 'Conviene saber', k1: 'Las herramientas solo funcionan cuando haces clic, en la página que estás viendo. No nos envían nada. Leer en voz alta usa las voces del navegador, y algunos navegadores procesan ciertas voces por internet.', k2: 'Algunos sitios bloquean este tipo de favoritos o protegen sus videos. En esos casos la herramienta puede no funcionar.', k3: 'En el celular, copia el código, guarda cualquier página en favoritos, luego edita el favorito y pega el código como dirección.', source: 'Código fuente en GitHub', drag: 'Arrastra este botón a la barra de favoritos.', copied: 'Código copiado. Pégalo como dirección de un favorito.', doc: 'Herramientas gratis para la barra de favoritos' },
+  en: { drag: 'Drag this button to your bookmarks bar.', copied: 'Code copied. Paste it as the address of a bookmark.', doc: document.title }
+};
+for (const el of document.querySelectorAll('[data-i18n]')) UI.en[el.dataset.i18n] ??= el.textContent;
+const $lang = document.getElementById('lang');
+const $msg = document.getElementById('msg');
+let timer;
+const say = (text) => { $msg.textContent = text; clearTimeout(timer); timer = setTimeout(() => { $msg.textContent = ''; }, 4000); };
+const show = (l) => {
+  document.documentElement.lang = l;
+  document.title = UI[l].doc;
+  $lang.value = l;
+  for (const el of document.querySelectorAll('[data-i18n]')) el.textContent = UI[l][el.dataset.i18n];
+  for (const el of document.querySelectorAll('[data-text]')) el.textContent = TOOLS[el.dataset.id][el.dataset.text][l];
+};
+const asked = new URLSearchParams(location.search).get('lang') || navigator.language.slice(0, 2);
+show(UI[asked] ? asked : 'en');
+$lang.addEventListener('change', () => show($lang.value));
+document.addEventListener('click', async (e) => {
+  if (e.target.closest('.grab')) { e.preventDefault(); say(UI[$lang.value].drag); return; }
+  const id = e.target.dataset?.copy;
+  if (!id) return;
+  const code = document.querySelector(`.grab[data-id="${id}"]`).getAttribute('href');
+  try { await navigator.clipboard.writeText(code); say(UI[$lang.value].copied); } catch { prompt('Ctrl+C', code); }
+});
+</script>
+</body>
+</html>

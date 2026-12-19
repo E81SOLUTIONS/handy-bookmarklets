@@ -1,0 +1,53 @@
+# Handy bookmarklets
+
+Small free tools that live in your browser's bookmarks bar. One click speeds up a video, darkens a page, cleans a link or
+saves a table as a spreadsheet. No extension to install and no account.
+
+**[Open the install page](https://e81solutions.github.io/handy-bookmarklets/)** and drag the buttons you want to your bookmarks bar.
+
+## Tools
+
+<!-- tools:en -->
+| Tool | What it does |
+|---|---|
+| [Video speed](tools/video-speed/code.js) | Plays any video from 0.5x to 4x, on YouTube and most other sites, and keeps the speed for the next one. |
+<!-- /tools -->
+
+## Install
+
+1. Show the bookmarks bar: `Ctrl+Shift+B` on Windows and Linux, `Cmd+Shift+B` on Mac.
+2. Open the [install page](https://e81solutions.github.io/handy-bookmarklets/).
+3. Drag a button to the bar. To use it, open any site and click it.
+
+If you would rather not drag, create a bookmark by hand and paste the text from the [dist](dist) folder as its address.
+
+## Good to know
+
+- The tools run only when you click them, on the page you are viewing. They send nothing to us.
+- *Read aloud* uses your browser's voices. Some browsers process certain voices online.
+- *WhatsApp without saving* opens `wa.me`, WhatsApp's official link, with the number you typed.
+- Some sites block bookmarklets or protect their videos. In those cases the tool may not work.
+- Messages appear in English, Portuguese or Spanish, following your browser.
+
+## Contribute
+
+Ideas and fixes are welcome: open an issue or a pull request. Each tool is a readable file in `tools/<name>/code.js`. After a
+change, run `node build.js` (no dependencies) to update the page, the `dist` folder and the tables in this file.
+
+## Português
+
+Ferramentas pequenas e gratuitas que ficam na barra de favoritos do navegador, sem instalar extensão e sem criar conta.
+
+1. Mostre a barra de favoritos com `Ctrl+Shift+B`.
+2. Abra a [página de instalação](https://e81solutions.github.io/handy-bookmarklets/).
+3. Arraste os botões que quiser para a barra. Para usar, abra um site e clique.
+
+<!-- tools:pt -->
+| Ferramenta | O que faz |
+|---|---|
+| [Velocidade do vídeo](tools/video-speed/code.js) | Toca qualquer vídeo de 0,5x a 4x, no YouTube e na maioria dos sites, e mantém a velocidade no próximo. |
+<!-- /tools -->
+
+## Licence
+
+[MIT](LICENSE). Made by [E81 Solutions](https://e81.uk).

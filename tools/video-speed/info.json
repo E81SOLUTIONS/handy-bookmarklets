@@ -1,0 +1,14 @@
+{
+  "order": 1,
+  "group": "video",
+  "name": {
+    "en": "Video speed",
+    "pt": "Velocidade do vídeo",
+    "es": "Velocidad del video"
+  },
+  "description": {
+    "en": "Plays any video from 0.5x to 4x, on YouTube and most other sites, and keeps the speed for the next one.",
+    "pt": "Toca qualquer vídeo de 0,5x a 4x, no YouTube e na maioria dos sites, e mantém a velocidade no próximo.",
+    "es": "Reproduce cualquier video de 0,5x a 4x, en YouTube y la mayoría de los sitios, y mantiene la velocidad en el siguiente."
+  }
+}
