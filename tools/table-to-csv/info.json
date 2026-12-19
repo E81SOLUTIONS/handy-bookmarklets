@@ -1,0 +1,14 @@
+{
+  "order": 10,
+  "group": "data",
+  "name": {
+    "en": "Table to spreadsheet",
+    "pt": "Tabela para planilha",
+    "es": "Tabla a hoja de cálculo"
+  },
+  "description": {
+    "en": "Saves a table from any page as a CSV file that opens in Excel or Google Sheets.",
+    "pt": "Salva a tabela de qualquer página em CSV, que abre no Excel ou no Google Planilhas.",
+    "es": "Guarda la tabla de cualquier página en CSV, que se abre en Excel o Google Sheets."
+  }
+}

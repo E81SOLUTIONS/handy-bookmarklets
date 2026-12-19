@@ -19,6 +19,7 @@ saves a table as a spreadsheet. No extension to install and no account.
 | [Count words](tools/word-count/code.js) | Shows words, characters and reading time for the selected text or the page. |
 | [Clean link](tools/clean-link/code.js) | Copies the page address without the tracking codes added by ads and social networks. |
 | [WhatsApp without saving](tools/whatsapp-chat/code.js) | Opens a WhatsApp chat with any number, without adding it to your contacts. |
+| [Table to spreadsheet](tools/table-to-csv/code.js) | Saves a table from any page as a CSV file that opens in Excel or Google Sheets. |
 <!-- /tools -->
 
 ## Install
@@ -62,6 +63,7 @@ Ferramentas pequenas e gratuitas que ficam na barra de favoritos do navegador, s
 | [Contar palavras](tools/word-count/code.js) | Mostra palavras, caracteres e tempo de leitura do texto selecionado ou da página. |
 | [Link limpo](tools/clean-link/code.js) | Copia o endereço da página sem os códigos de rastreio de anúncios e redes sociais. |
 | [WhatsApp sem salvar](tools/whatsapp-chat/code.js) | Abre uma conversa no WhatsApp com qualquer número, sem salvar nos contatos. |
+| [Tabela para planilha](tools/table-to-csv/code.js) | Salva a tabela de qualquer página em CSV, que abre no Excel ou no Google Planilhas. |
 <!-- /tools -->
 
 ## Licence
