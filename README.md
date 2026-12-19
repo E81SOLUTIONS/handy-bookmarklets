@@ -15,6 +15,7 @@ saves a table as a spreadsheet. No extension to install and no account.
 | [Repeat a part](tools/video-loop/code.js) | Marks a start and an end and repeats that part. Good for music, dance and languages. |
 | [Save video image](tools/video-frame/code.js) | Saves the current frame as a PNG at full quality, without player buttons. |
 | [Dark page](tools/dark-page/code.js) | Turns a bright page dark and keeps photos and videos in their normal colours. |
+| [Read aloud](tools/read-aloud/code.js) | Reads the selected text, or the whole article, with your browser's voice. |
 <!-- /tools -->
 
 ## Install
@@ -54,6 +55,7 @@ Ferramentas pequenas e gratuitas que ficam na barra de favoritos do navegador, s
 | [Repetir trecho](tools/video-loop/code.js) | Marca início e fim e repete o trecho. Bom para música, dança e idiomas. |
 | [Salvar imagem do vídeo](tools/video-frame/code.js) | Salva a cena atual em PNG na qualidade original, sem os botões do player. |
 | [Página escura](tools/dark-page/code.js) | Escurece uma página clara e mantém fotos e vídeos nas cores normais. |
+| [Ler em voz alta](tools/read-aloud/code.js) | Lê o texto selecionado, ou o artigo inteiro, com a voz do navegador. |
 <!-- /tools -->
 
 ## Licence
